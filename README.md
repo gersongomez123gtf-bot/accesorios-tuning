@@ -4,6 +4,11 @@ Demo web profesional, ligera y **sin frameworks ni dependencias npm**, pensada p
 mostrar un catálogo de accesorios de moto y auto con navegación por capas, precios
 demo en USD, fuentes de referencia, créditos de imagen y pendientes explícitos.
 
+- **Sitio publicado (GitHub Pages):** https://gersongomez123gtf-bot.github.io/accesorios-tuning/
+- **Código fuente:** https://github.com/gersongomez123gtf-bot/accesorios-tuning
+  (la rama `gh-pages` contiene el sitio estático que sirve Pages; en Pages la app
+  usa el respaldo `data/catalog.json` porque no hay backend Python).
+
 > **Es una demo, no una tienda.** No hay ventas, carrito, pagos, envíos, WhatsApp,
 > formularios, stock real ni datos de contacto. Los precios son de referencia y las
 > piezas tentativas están marcadas como «Por confirmar».
