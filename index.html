@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F4F6F9" id="meta-theme-color">
+  <title>Accesorios Tuning · Catálogo demo (El Salvador)</title>
+  <meta name="description" content="Demo interactiva de catálogo para Accesorios Tuning (El Salvador): iluminación LED, rotores de lujo, oil catch can y ajuste. Precios demo en USD, sin ventas ni envíos.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="assets/js/theme-init.js"></script>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <!-- Sprite de iconos SVG (trazos propios, sin dependencias externas) -->
+  <svg class="icon-sprite" aria-hidden="true" focusable="false" width="0" height="0">
+    <symbol id="i-cyclone" viewBox="0 0 24 24">
+      <path d="M12 12c0-4.2 3-7.5 6.8-7.5"/>
+      <path d="M12 12c4.2 0 7.5 3 7.5 6.8"/>
+      <path d="M12 12c0 4.2-3 7.5-6.8 7.5"/>
+      <path d="M12 12c-4.2 0-7.5-3-7.5-6.8"/>
+      <circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="4"/>
+      <path d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/>
+    </symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24">
+      <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 7 7 0 1 0 20 14.5Z"/>
+    </symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24">
+      <path d="M4 7h16M4 12h16M4 17h16"/>
+    </symbol>
+    <symbol id="i-close" viewBox="0 0 24 24">
+      <path d="M6 6l12 12M18 6L6 18"/>
+    </symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24">
+      <path d="M5 12h14M13 6l6 6-6 6"/>
+    </symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24">
+      <path d="M19 12H5M11 18l-6-6 6-6"/>
+    </symbol>
+    <symbol id="i-search" viewBox="0 0 24 24">
+      <circle cx="11" cy="11" r="7"/>
+      <path d="M20 20l-3.5-3.5"/>
+    </symbol>
+    <symbol id="i-info" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9"/>
+      <path d="M12 11v5M12 8h.01"/>
+    </symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24">
+      <path d="M12 4l9 15H3L12 4Z"/>
+      <path d="M12 10v4M12 17h.01"/>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24">
+      <path d="M5 12.5l4.5 4.5L19 7.5"/>
+    </symbol>
+    <symbol id="i-lightbulb" viewBox="0 0 24 24">
+      <path d="M9 18h6M10 21h4"/>
+      <path d="M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1.1 2.2h5c.1-1 .5-1.7 1.1-2.2A6 6 0 0 0 12 3Z"/>
+    </symbol>
+    <symbol id="i-rotor" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="8.5"/>
+      <circle cx="12" cy="12" r="2.2"/>
+      <path d="M12 9.8V3.5M14 13.2l5.4 3.2M10 13.2l-5.4 3.2"/>
+    </symbol>
+    <symbol id="i-canister" viewBox="0 0 24 24">
+      <path d="M7 9h10v8a3 3 0 0 1-3 3h-4a3 3 0 0 1-3-3V9Z"/>
+      <path d="M9 9V6h6v3M10 3h4M10 14h4"/>
+    </symbol>
+    <symbol id="i-wrench" viewBox="0 0 24 24">
+      <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+    </symbol>
+    <symbol id="i-external" viewBox="0 0 24 24">
+      <path d="M14 4h6v6M20 4l-9 9"/>
+      <path d="M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/>
+    </symbol>
+    <symbol id="i-link" viewBox="0 0 24 24">
+      <path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1.2 1.2"/>
+      <path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1.2-1.2"/>
+    </symbol>
+    <symbol id="i-image" viewBox="0 0 24 24">
+      <rect x="3" y="4" width="18" height="16" rx="2"/>
+      <circle cx="8.5" cy="9.5" r="1.5"/>
+      <path d="M21 16l-5-5L6 20"/>
+    </symbol>
+    <symbol id="i-database" viewBox="0 0 24 24">
+      <ellipse cx="12" cy="5" rx="8" ry="3"/>
+      <path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/>
+    </symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24">
+      <path d="M12 3l8 3v6c0 4.5-3.2 7.6-8 9-4.8-1.4-8-4.5-8-9V6l8-3Z"/>
+      <path d="M8.5 12l2.5 2.5 4.5-5"/>
+    </symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24">
+      <path d="M12 3l9 5-9 5-9-5 9-5Z"/>
+      <path d="M3 13l9 5 9-5M3 17.5l9 4.5 9-4.5"/>
+    </symbol>
+    <symbol id="i-palette" viewBox="0 0 24 24">
+      <path d="M12 3a9 9 0 1 0 0 18c1.4 0 2.2-1 2.2-2.1 0-.6-.2-1.1-.6-1.5-.4-.4-.6-.9-.6-1.5 0-1.1.9-2 2-2H17a4 4 0 0 0 4-4c0-3.9-4-6.9-9-6.9Z"/>
+      <circle cx="8" cy="10" r="1" fill="currentColor"/>
+      <circle cx="12" cy="7.5" r="1" fill="currentColor"/>
+      <circle cx="16" cy="10" r="1" fill="currentColor"/>
+    </symbol>
+    <symbol id="i-code" viewBox="0 0 24 24">
+      <path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13.5 6l-3 12"/>
+    </symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24">
+      <path d="M3.5 3.5h8.9L21 12.1 12.1 21 3.5 12.4V3.5Z"/>
+      <circle cx="7.8" cy="7.8" r="1.3"/>
+    </symbol>
+  </svg>
+
+  <button class="skip-link" type="button" data-skip-link>Saltar al contenido principal</button>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#/" aria-label="Accesorios Tuning, ir al inicio">
+        <span class="brand-mark" aria-hidden="true">
+          <svg class="icon" viewBox="0 0 24 24"><use href="#i-cyclone"></use></svg>
+        </span>
+        <span class="brand-name">Accesorios <span class="brand-accent">TUNING</span></span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Navegación principal">
+        <a class="nav-link" href="#/" data-nav="home">Inicio</a>
+        <a class="nav-link" href="#/catalogo" data-nav="catalogo">Catálogo</a>
+        <a class="nav-link" href="#/precios-bajos" data-nav="precios">Precios bajos</a>
+        <a class="nav-link" href="#/demo" data-nav="demo">La demo</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Cambiar a modo oscuro" title="Cambiar tema">
+          <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-moon"></use></svg>
+          <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sun"></use></svg>
+        </button>
+        <a class="btn btn-primary btn-pill header-cta" href="#/catalogo">Explorar catálogo</a>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Abrir menú de navegación">
+          <svg class="icon icon-menu" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-menu"></use></svg>
+          <svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <nav class="container mobile-nav-inner" aria-label="Navegación móvil">
+        <a class="mobile-nav-link" href="#/" data-nav="home">Inicio</a>
+        <a class="mobile-nav-link" href="#/catalogo" data-nav="catalogo">Catálogo</a>
+        <a class="mobile-nav-link" href="#/precios-bajos" data-nav="precios">Precios bajos</a>
+        <a class="mobile-nav-link" href="#/demo" data-nav="demo">La demo</a>
+        <a class="btn btn-primary mobile-nav-cta" href="#/catalogo">Explorar catálogo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main" id="contenido" tabindex="-1">
+    <div id="app" class="container">
+      <div class="loading-state" role="status">
+        <span class="spinner" aria-hidden="true"></span>
+        <p>Cargando catálogo demo…</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <a class="brand brand-footer" href="#/" aria-label="Accesorios Tuning, ir al inicio">
+          <span class="brand-mark" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24"><use href="#i-cyclone"></use></svg>
+          </span>
+          <span class="brand-name">Accesorios <span class="brand-accent">TUNING</span></span>
+        </a>
+        <nav class="footer-nav" aria-label="Navegación del pie de página">
+          <a href="#/catalogo">Catálogo</a>
+          <a href="#/precios-bajos">Precios bajos</a>
+          <a href="#/demo">La demo</a>
+        </nav>
+      </div>
+      <p class="footer-note">© 2026 Accesorios TUNING · Proyecto de demostración · El Salvador. Precios demo en USD; sin ventas, envíos ni pagos.</p>
+    </div>
+  </footer>
+
+  <dialog class="demo-dialog" id="demo-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-product dialog-variant dialog-price dialog-desc">
+    <div class="dialog-head">
+      <span class="dialog-icon" aria-hidden="true">
+        <svg class="icon" viewBox="0 0 24 24"><use href="#i-info"></use></svg>
+      </span>
+      <button class="icon-btn" id="dialog-close" type="button" aria-label="Cerrar aviso">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+    </div>
+    <div class="dialog-body">
+      <p class="dialog-eyebrow">Disponibilidad · Demo</p>
+      <h2 id="dialog-title">Consultar disponibilidad</h2>
+      <p class="dialog-product" id="dialog-product"></p>
+      <p class="dialog-variant" id="dialog-variant"></p>
+      <p class="dialog-price" id="dialog-price"></p>
+      <div class="dialog-copy" id="dialog-desc">
+        <p>Esta es una <strong>demo interactiva</strong>: todavía no hay compras, pagos, envíos ni canales de contacto activos.</p>
+        <p>El precio mostrado es una referencia demo en USD. Puedes seguir explorando el catálogo, revisar las fuentes de precios en «La demo» y volver cuando el proyecto esté listo.</p>
+      </div>
+    </div>
+    <div class="dialog-foot">
+      <a class="btn btn-link" href="#/demo/como-funciona" id="dialog-how">Cómo funciona la demo</a>
+      <button class="btn btn-primary" id="dialog-ok" type="button">Entendido</button>
+    </div>
+  </dialog>
+
+  <div class="sr-only" id="route-announcer" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <noscript>
+    <div class="noscript-note">Esta demo necesita JavaScript para navegar por el catálogo. Actívalo en tu navegador y vuelve a cargar la página.</div>
+  </noscript>
+</body>
+</html>
