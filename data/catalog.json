@@ -1,0 +1,1162 @@
+{
+  "meta": {
+    "siteName": "Accesorios Tuning",
+    "tagline": "Tu máquina, con más actitud.",
+    "currency": "USD",
+    "demo": true,
+    "version": "1.0.0",
+    "updated": "2026-12-19",
+    "location": "El Salvador",
+    "disclaimer": "Demo interactiva. Precios de referencia en USD; no hay ventas, envíos, pagos ni canales de contacto activos.",
+    "priceMethod": "Los precios demo se fijaron en el rango bajo de referencias locales verificadas cuando existen; si no hay referencia local, se marcan como tentativos y se explica el rango regional o internacional usado como contexto. No hay descuentos, precios tachados ni escasez artificial."
+  },
+  "categories": [
+    {
+      "id": "iluminacion-led",
+      "slug": "iluminacion-led",
+      "name": "Iluminación LED",
+      "tagline": "Que te vean venir.",
+      "description": "Cocuyos, focos y pares LED para tablero, placa, reversa y luces principales. Precios demo pensados para renovar la luz sin gastar de más.",
+      "accent": "blue",
+      "icon": "lightbulb",
+      "sort": 1,
+      "productCount": 4,
+      "fromPrice": 1.25
+    },
+    {
+      "id": "rotores-de-lujo",
+      "slug": "rotores-de-lujo",
+      "name": "Rotores de Lujo",
+      "tagline": "El detalle que gira miradas.",
+      "description": "Tapas decorativas de rotor con diseño tipo turbina y fijación magnética. Un acento visual para tu moto que no reemplaza ninguna función del motor.",
+      "accent": "violet",
+      "icon": "rotor",
+      "sort": 2,
+      "productCount": 1,
+      "fromPrice": 18.99
+    },
+    {
+      "id": "oil-catch-can",
+      "slug": "oil-catch-can",
+      "name": "Oil Catch Can",
+      "tagline": "Respiración más limpia para tu motor.",
+      "description": "Recuperadores de aceite en kit completo o formato compacto. Opciones anodizadas para cuidar el detalle y la presentación bajo el capó.",
+      "accent": "red",
+      "icon": "canister",
+      "sort": 3,
+      "productCount": 2,
+      "fromPrice": 22.99
+    },
+    {
+      "id": "ajuste-y-estilo",
+      "slug": "ajuste-y-estilo",
+      "name": "Ajuste y Estilo",
+      "tagline": "Cómo se siente también cuenta.",
+      "description": "Regulación de combustible, perillas de cambios y bieletas de descenso. Piezas para afinar la postura y el tacto de tu proyecto.",
+      "accent": "slate",
+      "icon": "wrench",
+      "sort": 4,
+      "productCount": 3,
+      "fromPrice": 6.99
+    }
+  ],
+  "subcategories": [
+    {
+      "id": "cocuyos-t10",
+      "slug": "cocuyos-t10",
+      "name": "Cocuyos T10",
+      "description": "Reemplazos compactos para tablero, placa y cortesía.",
+      "sort": 1,
+      "categoryId": "iluminacion-led",
+      "categorySlug": "iluminacion-led",
+      "productCount": 2,
+      "fromPrice": 1.25
+    },
+    {
+      "id": "focos-y-pares",
+      "slug": "focos-y-pares",
+      "name": "Focos y pares LED",
+      "description": "T15, 1156 y 1157 para reversa, freno y luces principales.",
+      "sort": 2,
+      "categoryId": "iluminacion-led",
+      "categorySlug": "iluminacion-led",
+      "productCount": 2,
+      "fromPrice": 4.99
+    },
+    {
+      "id": "tapas-de-magneto",
+      "slug": "tapas-de-magneto",
+      "name": "Tapas de magneto",
+      "description": "Diseño turbina con fijación magnética.",
+      "sort": 1,
+      "categoryId": "rotores-de-lujo",
+      "categorySlug": "rotores-de-lujo",
+      "productCount": 1,
+      "fromPrice": 18.99
+    },
+    {
+      "id": "kits-completos",
+      "slug": "kits-completos",
+      "name": "Kits completos",
+      "description": "Depósito, mangueras, filtro y accesorios de instalación.",
+      "sort": 1,
+      "categoryId": "oil-catch-can",
+      "categorySlug": "oil-catch-can",
+      "productCount": 1,
+      "fromPrice": 28.99
+    },
+    {
+      "id": "compactos",
+      "slug": "compactos",
+      "name": "Compactos",
+      "description": "Formato corto de dos puertos para espacios reducidos.",
+      "sort": 2,
+      "categoryId": "oil-catch-can",
+      "categorySlug": "oil-catch-can",
+      "productCount": 1,
+      "fromPrice": 22.99
+    },
+    {
+      "id": "regulacion-y-combustible",
+      "slug": "regulacion-y-combustible",
+      "name": "Regulación y combustible",
+      "description": "Reguladores ajustables con manómetro y conectores.",
+      "sort": 1,
+      "categoryId": "ajuste-y-estilo",
+      "categorySlug": "ajuste-y-estilo",
+      "productCount": 1,
+      "fromPrice": 24.99
+    },
+    {
+      "id": "interiores-y-palancas",
+      "slug": "interiores-y-palancas",
+      "name": "Interiores y palancas",
+      "description": "Perillas y pomos para el mando de cambios.",
+      "sort": 2,
+      "categoryId": "ajuste-y-estilo",
+      "categorySlug": "ajuste-y-estilo",
+      "productCount": 1,
+      "fromPrice": 6.99
+    },
+    {
+      "id": "suspension-y-detalle",
+      "slug": "suspension-y-detalle",
+      "name": "Suspensión y detalle",
+      "description": "Bieletas y piezas de ajuste para la altura de la moto.",
+      "sort": 3,
+      "categoryId": "ajuste-y-estilo",
+      "categorySlug": "ajuste-y-estilo",
+      "productCount": 1,
+      "fromPrice": 12.99
+    }
+  ],
+  "products": [
+    {
+      "id": "cocuyo-led-t10",
+      "slug": "cocuyo-led-t10",
+      "name": "Cocuyo LED T10",
+      "category": "iluminacion-led",
+      "categorySlug": "iluminacion-led",
+      "categoryName": "Iluminación LED",
+      "categoryAccent": "blue",
+      "categoryIcon": "lightbulb",
+      "subcategory": "cocuyos-t10",
+      "subcategorySlug": "cocuyos-t10",
+      "subcategoryName": "Cocuyos T10",
+      "hook": "Luz blanca para tablero, placa o cortesía, en presentación individual.",
+      "short": "Reemplazo LED compacto tipo T10 para detalles de iluminación diaria.",
+      "description": "Cocuyo LED tipo T10 en presentación individual. Es un reemplazo compacto para luces de tablero, placa, puerta o cortesía en autos y motos que utilizan ese casquillo. La referencia local de Platinosv registra este formato desde $0.75 por unidad en blanco y $1.25 en color; esta demo lo deja en $1.25 con acabado blanco o color.",
+      "price": 1.25,
+      "priceCents": 125,
+      "priceNote": "Precio demo por unidad",
+      "badge": "Precio más bajo",
+      "featured": true,
+      "lowPrice": true,
+      "confidence": "identificado",
+      "tentativeReason": null,
+      "image": "assets/img/led-t10-unit.jpg",
+      "imageAlt": "Cocuyo LED T10 individual con detalle de lente y casquillo",
+      "imageCredit": "Max Inc Moto · foto de producto de referencia",
+      "variants": [
+        {
+          "name": "Blanco",
+          "swatch": "#EAF2FF",
+          "swatch2": "#BFD5F2",
+          "note": "Tono blanco frío de referencia."
+        },
+        {
+          "name": "Color",
+          "swatch": "#FFC857",
+          "swatch2": "#FF9A3D",
+          "note": "Tono color de referencia; el tono exacto se confirma con proveedor."
+        }
+      ],
+      "gallery": [],
+      "includes": [
+        "1 cocuyo LED T10 (unidad)",
+        "Presentación individual para reposición"
+      ],
+      "specs": [
+        {
+          "label": "Tipo",
+          "value": "T10 (formato compacto para tablero, placa o cortesía)"
+        },
+        {
+          "label": "Presentación",
+          "value": "1 unidad"
+        },
+        {
+          "label": "Alimentación",
+          "value": "12 V, según referencia del formato; confirmar en tu vehículo"
+        },
+        {
+          "label": "Luz",
+          "value": "Blanca o color, según variante"
+        }
+      ],
+      "notes": [
+        {
+          "kind": "compatibilidad",
+          "text": "Verifica el portabombillo y la polaridad antes de instalar. La compatibilidad exacta con tu vehículo está por confirmar."
+        },
+        {
+          "kind": "visual",
+          "text": "La imagen es una referencia visual de producto; el empaque puede variar."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Platinosv · El Salvador (Facebook)",
+          "benchmark": "Bombillo LED T10 para tablero de carro/moto: blanco $0.75 c/u; color $1.25 c/u.",
+          "url": "https://www.facebook.com/platinosv/posts/bombillo-led-t10-para-tablero-de-carro-y-motoprecioblanco-075-cu-color-125-cuco/272786957645226/"
+        },
+        {
+          "label": "Platinosv · presentaciones T10",
+          "benchmark": "Bombillo LED T10 4014-15LED para placa, puerta, techo o baúl: $2.00 c/u.",
+          "url": "https://www.facebook.com/platinosv/posts/bombillo-led-t10-4014-15led-para-luz-de-placa-puerta-techo-o-ba%C3%BAl-%EF%B8%8Ffijo-12v%EF%B8%8Falta/1200446625611088/"
+        }
+      ]
+    },
+    {
+      "id": "duo-cocuyos-led-t10",
+      "slug": "duo-cocuyos-led-t10",
+      "name": "Dúo Cocuyos LED T10",
+      "category": "iluminacion-led",
+      "categorySlug": "iluminacion-led",
+      "categoryName": "Iluminación LED",
+      "categoryAccent": "blue",
+      "categoryIcon": "lightbulb",
+      "subcategory": "cocuyos-t10",
+      "subcategorySlug": "cocuyos-t10",
+      "subcategoryName": "Cocuyos T10",
+      "hook": "Dos unidades para renovar el par completo con el mismo tono.",
+      "short": "Par de cocuyos T10 para cambiar dos puntos de luz a la vez.",
+      "description": "Presentación de dos cocuyos LED T10 para cambiar un par completo y mantener un tono uniforme. Útil para placa, cortesía o tablero cuando se requiere más de una unidad. Confirma el casquillo antes de elegir.",
+      "price": 2.5,
+      "priceCents": 250,
+      "priceNote": "Precio demo por par (2 unidades)",
+      "badge": null,
+      "featured": false,
+      "lowPrice": true,
+      "confidence": "identificado",
+      "tentativeReason": null,
+      "image": "assets/img/led-t10-duo.jpg",
+      "imageAlt": "Par de cocuyos LED T10 con lente transparente sobre fondo gris claro",
+      "imageCredit": "Referencia visual generada para esta demo en Stitch",
+      "variants": [],
+      "gallery": [],
+      "includes": [
+        "2 cocuyos LED T10",
+        "Presentación en par"
+      ],
+      "specs": [
+        {
+          "label": "Tipo",
+          "value": "T10 (formato compacto para tablero, placa o cortesía)"
+        },
+        {
+          "label": "Presentación",
+          "value": "Par (2 unidades)"
+        },
+        {
+          "label": "Alimentación",
+          "value": "12 V, según referencia del formato; confirmar en tu vehículo"
+        },
+        {
+          "label": "Luz",
+          "value": "Blanca fría de referencia"
+        }
+      ],
+      "notes": [
+        {
+          "kind": "compatibilidad",
+          "text": "Verifica el portabombillo y la polaridad antes de instalar. La compatibilidad exacta con tu vehículo está por confirmar."
+        },
+        {
+          "kind": "visual",
+          "text": "La imagen es una referencia visual; el diseño del disipador puede variar según lote."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Platinosv · El Salvador (Facebook)",
+          "benchmark": "Bombillo LED T10 para tablero de carro/moto: blanco $0.75 c/u; color $1.25 c/u. Referencia por par: $1.50–$2.50.",
+          "url": "https://www.facebook.com/platinosv/posts/bombillo-led-t10-para-tablero-de-carro-y-motoprecioblanco-075-cu-color-125-cuco/272786957645226/"
+        },
+        {
+          "label": "Platinosv · presentaciones T10",
+          "benchmark": "Bombillo LED T10 4014-15LED para placa, puerta, techo o baúl: $2.00 c/u.",
+          "url": "https://www.facebook.com/platinosv/posts/bombillo-led-t10-4014-15led-para-luz-de-placa-puerta-techo-o-ba%C3%BAl-%EF%B8%8Ffijo-12v%EF%B8%8Falta/1200446625611088/"
+        }
+      ]
+    },
+    {
+      "id": "bombillo-led-t15-lupa-par",
+      "slug": "bombillo-led-t15-lupa-par",
+      "name": "Bombillo LED T15 con Lupa (Par)",
+      "category": "iluminacion-led",
+      "categorySlug": "iluminacion-led",
+      "categoryName": "Iluminación LED",
+      "categoryAccent": "blue",
+      "categoryIcon": "lightbulb",
+      "subcategory": "focos-y-pares",
+      "subcategorySlug": "focos-y-pares",
+      "subcategoryName": "Focos y pares LED",
+      "hook": "Par de bombillos T15 con lente tipo lupa para reversa o señalización.",
+      "short": "Formato T15 con lupa frontal, en presentación de dos unidades.",
+      "description": "Par de bombillos LED T15 con lente tipo lupa, un formato habitual para luz de reversa y señalización. La referencia regional ronda los $5.00 el par en presentaciones económicas; en El Salvador las opciones premium llegan a $25.00. Esta demo fija $4.99 por el par.",
+      "price": 4.99,
+      "priceCents": 499,
+      "priceNote": "Precio demo por par (2 unidades)",
+      "badge": null,
+      "featured": false,
+      "lowPrice": true,
+      "confidence": "identificado",
+      "tentativeReason": null,
+      "image": "assets/img/led-t15.jpg",
+      "imageAlt": "Par de bombillos LED T15 con lente tipo lupa",
+      "imageCredit": "Senzeal Auto · foto de producto de referencia",
+      "variants": [],
+      "gallery": [],
+      "includes": [
+        "2 bombillos LED T15 con lupa",
+        "Presentación en par"
+      ],
+      "specs": [
+        {
+          "label": "Tipo",
+          "value": "T15 / W16W (referencia del formato); confirmar el casquillo en tu vehículo"
+        },
+        {
+          "label": "Presentación",
+          "value": "Par (2 unidades)"
+        },
+        {
+          "label": "Diseño",
+          "value": "Lente frontal tipo lupa"
+        },
+        {
+          "label": "Uso",
+          "value": "Luz de reversa o señalización; verificar compatibilidad"
+        }
+      ],
+      "notes": [
+        {
+          "kind": "compatibilidad",
+          "text": "El formato T15 es habitual en luces de reversa, pero debes confirmar el casquillo y el espacio disponible en tu vehículo."
+        },
+        {
+          "kind": "visual",
+          "text": "La foto muestra el producto y un ejemplo de luz encendida; el tono puede variar según lote."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Referencia regional · Instagram",
+          "benchmark": "Bombillo LED T15: $2.50 c/u y $5.00 el par (referencia regional, no local).",
+          "url": null
+        },
+        {
+          "label": "Distrito Racing · El Salvador",
+          "benchmark": "Bombillos LED premium: desde $10.00–$25.00 el par según tipo y función.",
+          "url": "https://distritoracingsv.com/productos/motocicleta"
+        }
+      ]
+    },
+    {
+      "id": "par-led-1156-1157",
+      "slug": "par-led-1156-1157",
+      "name": "Par LED Alta Luminosidad 1156/1157",
+      "category": "iluminacion-led",
+      "categorySlug": "iluminacion-led",
+      "categoryName": "Iluminación LED",
+      "categoryAccent": "blue",
+      "categoryIcon": "lightbulb",
+      "subcategory": "focos-y-pares",
+      "subcategorySlug": "focos-y-pares",
+      "subcategoryName": "Focos y pares LED",
+      "hook": "Par de LED blancos para luces principales, freno o señalización.",
+      "short": "Elige casquillo de un contacto (1156) o doble contacto (1157).",
+      "description": "Par de bombillos LED blancos de alta luminosidad, disponibles en referencia de un contacto (1156) o doble contacto (1157). En El Salvador, Distrito Racing comercializa opciones 1157 blancas por $25.00 el par y referencias 1156 desde $10.00; esta demo propone $8.99 el par.",
+      "price": 8.99,
+      "priceCents": 899,
+      "priceNote": "Precio demo por par (2 unidades)",
+      "badge": null,
+      "featured": false,
+      "lowPrice": true,
+      "confidence": "identificado",
+      "tentativeReason": null,
+      "image": "assets/img/led-1157.jpg",
+      "imageAlt": "Par de bombillos LED blancos 1156/1157 con cuerpo metálico",
+      "imageCredit": "UP Auto · foto de producto de referencia",
+      "variants": [
+        {
+          "name": "1156 · Blanco",
+          "swatch": "#F4F7FB",
+          "swatch2": "#C7D4E6",
+          "note": "Un contacto. Uso frecuente en reversa o señalización."
+        },
+        {
+          "name": "1157 · Blanco",
+          "swatch": "#DCE8FF",
+          "swatch2": "#9FB9DD",
+          "note": "Doble contacto. Uso frecuente en freno y luz principal."
+        }
+      ],
+      "gallery": [],
+      "includes": [
+        "2 bombillos LED blancos (par)",
+        "Casquillo 1156 u 1157 según la variante elegida"
+      ],
+      "specs": [
+        {
+          "label": "Casquillo",
+          "value": "1156 (1 contacto) o 1157 (2 contactos), según variante"
+        },
+        {
+          "label": "Presentación",
+          "value": "Par (2 unidades)"
+        },
+        {
+          "label": "Luz",
+          "value": "Blanca fría de referencia"
+        },
+        {
+          "label": "Uso",
+          "value": "Luces principales, freno o señalización; confirmar casquillo y polaridad"
+        }
+      ],
+      "notes": [
+        {
+          "kind": "compatibilidad",
+          "text": "1156 y 1157 no son intercambiables. Confirma el casquillo de tu vehículo antes de elegir la variante."
+        },
+        {
+          "kind": "precio",
+          "text": "El precio demo es el mismo para ambas variantes."
+        },
+        {
+          "kind": "visual",
+          "text": "La imagen es una referencia de producto; el modelo exacto puede variar."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Distrito Racing · El Salvador",
+          "benchmark": "Bombillos LED blancos 1157: $25.00 el par. Bombillos LED 1156: desde $10.00.",
+          "url": "https://distritoracingsv.com/productos/motocicleta"
+        }
+      ]
+    },
+    {
+      "id": "kit-oil-catch-can-anodizado",
+      "slug": "kit-oil-catch-can-anodizado",
+      "name": "Kit Oil Catch Can Anodizado",
+      "category": "oil-catch-can",
+      "categorySlug": "oil-catch-can",
+      "categoryName": "Oil Catch Can",
+      "categoryAccent": "red",
+      "categoryIcon": "canister",
+      "subcategory": "kits-completos",
+      "subcategorySlug": "kits-completos",
+      "subcategoryName": "Kits completos",
+      "hook": "Depósito anodizado, mangueras, abrazaderas y filtro para armar el kit completo.",
+      "short": "Recuperador de aceite tipo kit, con acabado anodizado y filtro de respiradero.",
+      "description": "Kit recuperador de aceite de uso universal con depósito cilíndrico anodizado y accesorios para instalación. En las capturas aparece en versiones de color azul, rojo y morado; una publicación local de El Salvador ofrece un Oil Catch Can a $35.00. Esta demo lo deja en $28.99 como precio de referencia.",
+      "price": 28.99,
+      "priceCents": 2899,
+      "priceNote": "Precio demo del kit",
+      "badge": "Destacado",
+      "featured": true,
+      "lowPrice": false,
+      "confidence": "identificado",
+      "tentativeReason": null,
+      "image": "assets/img/catch-can-kit.jpg",
+      "imageAlt": "Kit Oil Catch Can anodizado rojo con mangueras, abrazaderas, filtro y tornillería",
+      "imageCredit": "Referencia visual generada para esta demo en Stitch",
+      "variants": [
+        {
+          "name": "Azul anodizado",
+          "swatch": "#1F5FD1",
+          "swatch2": "#3E8BFF",
+          "note": "Acabado de referencia."
+        },
+        {
+          "name": "Rojo anodizado",
+          "swatch": "#C62F36",
+          "swatch2": "#F05B5F",
+          "note": "Acabado de referencia."
+        },
+        {
+          "name": "Morado anodizado",
+          "swatch": "#6D2CE4",
+          "swatch2": "#A06BFF",
+          "note": "Acabado de referencia."
+        },
+        {
+          "name": "Negro",
+          "swatch": "#1D222B",
+          "swatch2": "#3A4352",
+          "note": "Acabado ilustrativo; disponibilidad por confirmar."
+        }
+      ],
+      "gallery": [],
+      "includes": [
+        "1 depósito Oil Catch Can anodizado",
+        "Filtro de respiradero (breather)",
+        "Mangueras y abrazaderas de referencia",
+        "Adaptadores y tornillería de instalación (según kit)",
+        "Soporte de fijación"
+      ],
+      "specs": [
+        {
+          "label": "Capacidad",
+          "value": "300 ml (referencia habitual del formato; confirmar con proveedor)"
+        },
+        {
+          "label": "Material",
+          "value": "Aluminio anodizado (referencia del producto)"
+        },
+        {
+          "label": "Montaje",
+          "value": "Universal; requiere adaptar mangueras según motor"
+        },
+        {
+          "label": "Contenido",
+          "value": "Kit con depósito, filtro, mangueras y accesorios"
+        }
+      ],
+      "notes": [
+        {
+          "kind": "compatibilidad",
+          "text": "Instalación universal de referencia. Verifica diámetros de manguera y espacio disponible antes de comprar."
+        },
+        {
+          "kind": "instalacion",
+          "text": "La instalación en el circuito de respiración debe revisarla un mecánico."
+        },
+        {
+          "kind": "visual",
+          "text": "Los colores son ilustrativos; la disponibilidad de cada acabado está por confirmar."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Publicación local · El Salvador (Facebook)",
+          "benchmark": "Oil Catch Can publicado a $35.00 USD, con envíos a todo el país (San Luis Talpa, La Paz). Referencia de El Salvador.",
+          "url": "https://www.facebook.com/groups/316885148695377/posts/2953487455035120/"
+        }
+      ]
+    },
+    {
+      "id": "oil-catch-can-compacto",
+      "slug": "oil-catch-can-compacto",
+      "name": "Oil Catch Can Compacto 2 Puertos",
+      "category": "oil-catch-can",
+      "categorySlug": "oil-catch-can",
+      "categoryName": "Oil Catch Can",
+      "categoryAccent": "red",
+      "categoryIcon": "canister",
+      "subcategory": "compactos",
+      "subcategorySlug": "compactos",
+      "subcategoryName": "Compactos",
+      "hook": "Formato corto de dos puertos con respiradero, pensado para espacios reducidos.",
+      "short": "La misma idea del catch can en un cuerpo compacto de dos puertos.",
+      "description": "Versión compacta de recuperador de aceite con dos puertos y filtro de respiradero. Comparte la función del kit completo en un cuerpo más corto; en las capturas se ve junto a los kits anodizados. Sin una referencia local propia del formato compacto, el precio demo se mantiene por debajo del Oil Catch Can local de $35.00.",
+      "price": 22.99,
+      "priceCents": 2299,
+      "priceNote": "Precio demo del kit compacto",
+      "badge": null,
+      "featured": false,
+      "lowPrice": true,
+      "confidence": "identificado",
+      "tentativeReason": null,
+      "image": "assets/img/catch-can-compact.jpg",
+      "imageAlt": "Oil Catch Can compacto negro con filtro de respiradero, conectores y abrazaderas",
+      "imageCredit": "Imagen de producto de referencia (Amazon)",
+      "variants": [
+        {
+          "name": "Negro",
+          "swatch": "#20242C",
+          "swatch2": "#454E5C",
+          "note": "Acabado negro de referencia."
+        },
+        {
+          "name": "Azul",
+          "swatch": "#1F5FD1",
+          "swatch2": "#3E8BFF",
+          "note": "Acabado azul ilustrativo; disponibilidad por confirmar."
+        }
+      ],
+      "gallery": [],
+      "includes": [
+        "1 depósito compacto de 2 puertos",
+        "Filtro de respiradero",
+        "Conectores, abrazaderas y tornillería de referencia"
+      ],
+      "specs": [
+        {
+          "label": "Formato",
+          "value": "Compacto, 2 puertos"
+        },
+        {
+          "label": "Material",
+          "value": "Aluminio anodizado (referencia del producto)"
+        },
+        {
+          "label": "Fijación",
+          "value": "Abrazadera lateral con soporte"
+        },
+        {
+          "label": "Capacidad",
+          "value": "Por confirmar con proveedor"
+        }
+      ],
+      "notes": [
+        {
+          "kind": "compatibilidad",
+          "text": "Verifica el diámetro de los conectores y el espacio disponible en el compartimento del motor."
+        },
+        {
+          "kind": "instalacion",
+          "text": "La instalación en el circuito de respiración debe revisarla un mecánico."
+        },
+        {
+          "kind": "tecnico",
+          "text": "Capacidad y diámetro exacto de conectores por confirmar."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Publicación local · El Salvador (Facebook)",
+          "benchmark": "Oil Catch Can de referencia publicado a $35.00 USD. No se encontró precio local específico para el formato compacto.",
+          "url": "https://www.facebook.com/groups/316885148695377/posts/2953487455035120/"
+        }
+      ]
+    },
+    {
+      "id": "rotor-de-lujo-tapa-magneto",
+      "slug": "rotor-de-lujo-tapa-magneto",
+      "name": "Rotor de Lujo · Tapa Magneto",
+      "category": "rotores-de-lujo",
+      "categorySlug": "rotores-de-lujo",
+      "categoryName": "Rotores de Lujo",
+      "categoryAccent": "violet",
+      "categoryIcon": "rotor",
+      "subcategory": "tapas-de-magneto",
+      "subcategorySlug": "tapas-de-magneto",
+      "subcategoryName": "Tapas de magneto",
+      "hook": "Tapa decorativa con diseño turbina y fijación magnética. El detalle que gira miradas.",
+      "short": "No es un ventilador: es una tapa decorativa de rotor/magneto para moto.",
+      "description": "Pieza decorativa para el rotor/magneto de la moto: no es un ventilador ni una pieza funcional del motor. La ficha de referencia de Nipon Power la describe con diseño tipo turbina, aluminio mecanizado por CNC, fijación magnética y compatibilidad con AKT NKD 125 en varios colores. Las referencias regionales de rotores de lujo arrancan alrededor de $20.00; esta demo la fija en $18.99.",
+      "price": 18.99,
+      "priceCents": 1899,
+      "priceNote": "Precio demo por unidad",
+      "badge": "Destacado",
+      "featured": true,
+      "lowPrice": false,
+      "confidence": "identificado",
+      "tentativeReason": null,
+      "image": "assets/img/rotor-lujo.jpg",
+      "imageAlt": "Tapa de rotor decorativa con diseño turbina en tonos azul y morado anodizado",
+      "imageCredit": "Referencia visual generada para esta demo en Stitch",
+      "variants": [
+        {
+          "name": "Azul",
+          "swatch": "#1E63E9",
+          "swatch2": "#3E91FF",
+          "note": "Color de referencia."
+        },
+        {
+          "name": "Morado",
+          "swatch": "#7A3FF2",
+          "swatch2": "#A775FF",
+          "note": "Color de referencia."
+        },
+        {
+          "name": "Negro",
+          "swatch": "#20242C",
+          "swatch2": "#444C5A",
+          "note": "Color ilustrativo; disponibilidad por confirmar."
+        },
+        {
+          "name": "Rojo",
+          "swatch": "#D93A3A",
+          "swatch2": "#FF6767",
+          "note": "Color ilustrativo; disponibilidad por confirmar."
+        },
+        {
+          "name": "Plata",
+          "swatch": "#C9D0DA",
+          "swatch2": "#EEF2F7",
+          "note": "Color ilustrativo; disponibilidad por confirmar."
+        },
+        {
+          "name": "Tornasol",
+          "swatch": "#4DA3FF",
+          "swatch2": "#C45CFF",
+          "note": "Acabado multicolor de referencia."
+        }
+      ],
+      "gallery": [],
+      "includes": [
+        "1 tapa decorativa de rotor (tapa de magneto)",
+        "Fijación magnética integrada (según ficha de referencia)",
+        "Presentación individual; el empaque puede variar"
+      ],
+      "specs": [
+        {
+          "label": "Tipo",
+          "value": "Tapa decorativa de rotor/magneto; no es ventilador ni componente funcional"
+        },
+        {
+          "label": "Diseño",
+          "value": "Turbina"
+        },
+        {
+          "label": "Material",
+          "value": "Aluminio mecanizado CNC (según ficha de referencia)"
+        },
+        {
+          "label": "Fijación",
+          "value": "Magnética (según ficha de referencia)"
+        },
+        {
+          "label": "Compatibilidad de referencia",
+          "value": "AKT NKD 125; confirmar modelo, año y espacio disponible"
+        }
+      ],
+      "notes": [
+        {
+          "kind": "compatibilidad",
+          "text": "La ficha de Nipon Power la indica para AKT NKD 125. Mide y confirma antes de instalar en otro modelo."
+        },
+        {
+          "kind": "visual",
+          "text": "Los colores son ilustrativos; la disponibilidad de cada acabado está por confirmar."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Referencias regionales · TikTok",
+          "benchmark": "Rotor de lujo anunciado desde $20.00 USD.",
+          "url": null
+        },
+        {
+          "label": "Nipon Power · ficha de producto",
+          "benchmark": "Tapa de rotor de lujo magnética, diseño turbina, para AKT NKD 125. Referencia regional de precio superior a esta demo.",
+          "url": "https://niponpower.co/products/tapa-de-rotor-de-lujo-magnetica-akt-nkd-125-diseno-turbina-colores-np-r22"
+        }
+      ]
+    },
+    {
+      "id": "regulador-de-presion-ajustable",
+      "slug": "regulador-de-presion-ajustable",
+      "name": "Regulador de Presión Ajustable",
+      "category": "ajuste-y-estilo",
+      "categorySlug": "ajuste-y-estilo",
+      "categoryName": "Ajuste y Estilo",
+      "categoryAccent": "slate",
+      "categoryIcon": "wrench",
+      "subcategory": "regulacion-y-combustible",
+      "subcategorySlug": "regulacion-y-combustible",
+      "subcategoryName": "Regulación y combustible",
+      "hook": "Regulador ajustable con manómetro, mangueras y conectores para la línea de combustible.",
+      "short": "Kit de referencia universal para regulación de presión de combustible.",
+      "description": "Regulador de presión de combustible ajustable de referencia universal. La imagen muestra un kit con manómetro, mangueras y conectores AN6; en El Salvador, Importec SV lista un regulador universal genérico a $32.00 y las versiones ajustables de gama alta se mueven en un rango muy superior. Esta demo propone $24.99 como referencia económica.",
+      "price": 24.99,
+      "priceCents": 2499,
+      "priceNote": "Precio demo de referencia",
+      "badge": null,
+      "featured": false,
+      "lowPrice": true,
+      "confidence": "identificado",
+      "tentativeReason": null,
+      "image": "assets/img/regulador-presion.jpg",
+      "imageAlt": "Kit de regulador de presión de combustible ajustable con manómetro, mangueras y conectores rojos y azules",
+      "imageCredit": "Parts Agent · foto de producto de referencia",
+      "variants": [
+        {
+          "name": "Rojo / Azul",
+          "swatch": "#C63A32",
+          "swatch2": "#2459C4",
+          "note": "Combinación de referencia."
+        },
+        {
+          "name": "Negro / Rojo",
+          "swatch": "#20242C",
+          "swatch2": "#C63A32",
+          "note": "Combinación ilustrativa; disponibilidad por confirmar."
+        }
+      ],
+      "gallery": [],
+      "includes": [
+        "1 regulador ajustable",
+        "1 manómetro de referencia",
+        "Mangueras y conectores AN6 (según kit)",
+        "Adaptadores y sellos de referencia"
+      ],
+      "specs": [
+        {
+          "label": "Tipo",
+          "value": "Regulador de presión de combustible ajustable"
+        },
+        {
+          "label": "Conexiones",
+          "value": "AN6 / 6AN (según kit de referencia)"
+        },
+        {
+          "label": "Uso",
+          "value": "Línea de combustible; aplicación universal"
+        },
+        {
+          "label": "Presión",
+          "value": "Por confirmar según configuración y proveedor"
+        }
+      ],
+      "notes": [
+        {
+          "kind": "instalacion",
+          "text": "Requiere calibrar presión y revisar fugas. La instalación debe realizarla un especialista."
+        },
+        {
+          "kind": "tecnico",
+          "text": "La configuración exacta del kit (mangueras y conectores) está por confirmar con proveedor."
+        },
+        {
+          "kind": "visual",
+          "text": "La imagen muestra un kit de referencia; accesorios y acabados pueden variar."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Importec SV · El Salvador",
+          "benchmark": "Regulador de presión de gasolina universal genérico: $32.00 USD. Las versiones ajustables de gama alta en El Salvador se cotizan muy por encima de esta referencia.",
+          "url": "https://importecsv.com/producto/regulador-presion-de-gasolina-universal-generico/"
+        }
+      ]
+    },
+    {
+      "id": "perilla-de-cambios-sport-5r",
+      "slug": "perilla-de-cambios-sport-5r",
+      "name": "Perilla de Cambios Sport 5+R",
+      "category": "ajuste-y-estilo",
+      "categorySlug": "ajuste-y-estilo",
+      "categoryName": "Ajuste y Estilo",
+      "categoryAccent": "slate",
+      "categoryIcon": "wrench",
+      "subcategory": "interiores-y-palancas",
+      "subcategorySlug": "interiores-y-palancas",
+      "subcategoryName": "Interiores y palancas",
+      "hook": "Pomo esférico con patrón 5 velocidades + reversa y adaptadores roscados.",
+      "short": "Perilla tipo esfera para palanca de cambios manual. Modelo por confirmar.",
+      "description": "Perilla de cambios tipo esfera con patrón 5+R. Las capturas muestran un pomo negro con detalles claros; no hay una referencia local de precio verificada para este modelo, así que el nombre y el precio demo ($6.99) son tentativos y se apoyan en el rango regional de perillas universales económicas.",
+      "price": 6.99,
+      "priceCents": 699,
+      "priceNote": "Precio demo tentativo",
+      "badge": null,
+      "featured": false,
+      "lowPrice": true,
+      "confidence": "tentativo",
+      "tentativeReason": "La pieza se identifica como perilla de cambios por las capturas, pero el modelo exacto y las roscas están por confirmar.",
+      "image": "assets/img/perilla-cambios.jpg",
+      "imageAlt": "Perilla de cambios esférica negra con patrón de 5 velocidades y adaptadores roscados",
+      "imageCredit": "Imagen de producto de referencia (Walmart Marketplace)",
+      "variants": [
+        {
+          "name": "Negro / Rojo",
+          "swatch": "#15181E",
+          "swatch2": "#D43B3B",
+          "note": "Acabado de referencia; el modelo exacto está por confirmar."
+        }
+      ],
+      "gallery": [],
+      "includes": [
+        "1 perilla de cambios esférica",
+        "Adaptadores roscados de referencia (según kit)"
+      ],
+      "specs": [
+        {
+          "label": "Estilo",
+          "value": "Esfera tipo sport"
+        },
+        {
+          "label": "Patrón",
+          "value": "5 velocidades + reversa (5+R)"
+        },
+        {
+          "label": "Material",
+          "value": "Por confirmar; referencia de aluminio o resina"
+        },
+        {
+          "label": "Roscas",
+          "value": "Por confirmar según vehículo"
+        }
+      ],
+      "notes": [
+        {
+          "kind": "tentativo",
+          "text": "Identificación tentativa: confirma el modelo de palanca y la rosca antes de considerar esta pieza."
+        },
+        {
+          "kind": "visual",
+          "text": "La imagen es ilustrativa del estilo; el diseño grabado puede variar."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Referencia regional · perillas universales",
+          "benchmark": "Perillas universales económicas: rango aproximado de $6.00–$15.00 USD. Sin referencia local salvadoreña verificada para este modelo.",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "link-de-descenso-5-posiciones",
+      "slug": "link-de-descenso-5-posiciones",
+      "name": "Link de Descenso 5 Posiciones",
+      "category": "ajuste-y-estilo",
+      "categorySlug": "ajuste-y-estilo",
+      "categoryName": "Ajuste y Estilo",
+      "categoryAccent": "slate",
+      "categoryIcon": "wrench",
+      "subcategory": "suspension-y-detalle",
+      "subcategorySlug": "suspension-y-detalle",
+      "subcategoryName": "Suspensión y detalle",
+      "hook": "Bieletas anodizadas con cinco posiciones de ajuste. Identificación tentativa.",
+      "short": "Barras multiperforadas interpretadas como bieletas de descenso para moto.",
+      "description": "Barras de aluminio con cinco huecos, interpretadas a partir de las capturas como bieletas o links de descenso para suspensión trasera de moto. No hay referencia local verificada de esta pieza: el precio demo ($12.99), el nombre y la ficha son tentativos. Las referencias internacionales de links CNC de marca son mucho más caras ($145 a $205 o más), por lo que este monto no debe tomarse como cotización.",
+      "price": 12.99,
+      "priceCents": 1299,
+      "priceNote": "Precio demo tentativo",
+      "badge": null,
+      "featured": false,
+      "lowPrice": false,
+      "confidence": "tentativo",
+      "tentativeReason": "Las barras multiperforadas de las capturas se interpretan como bieletas de descenso, pero la pieza y su compatibilidad no están confirmadas.",
+      "image": "assets/img/link-descenso.jpg",
+      "imageAlt": "Par de bieletas de descenso negras con cinco huecos de ajuste",
+      "imageCredit": "Voodoo Moto · foto de producto de referencia",
+      "variants": [
+        {
+          "name": "Negro",
+          "swatch": "#1C2027",
+          "swatch2": "#424B59",
+          "note": "Acabado de la imagen de referencia."
+        },
+        {
+          "name": "Rojo",
+          "swatch": "#C93A3A",
+          "swatch2": "#EB6666",
+          "note": "Acabado ilustrativo; disponibilidad por confirmar."
+        }
+      ],
+      "gallery": [],
+      "includes": [
+        "1 par de bieletas de descenso de referencia",
+        "Cinco posiciones de ajuste (5 huecos)"
+      ],
+      "specs": [
+        {
+          "label": "Tipo",
+          "value": "Bieleta / link de descenso — por confirmar"
+        },
+        {
+          "label": "Ajuste",
+          "value": "5 posiciones"
+        },
+        {
+          "label": "Material",
+          "value": "Aluminio mecanizado (referencia visual)"
+        },
+        {
+          "label": "Compatibilidad",
+          "value": "Por confirmar según moto y sistema de suspensión"
+        }
+      ],
+      "notes": [
+        {
+          "kind": "tentativo",
+          "text": "Nombre, función y compatibilidad por confirmar con las capturas originales y el proveedor."
+        },
+        {
+          "kind": "instalacion",
+          "text": "Modifica la altura y la geometría trasera; la instalación debe validarla un mecánico."
+        },
+        {
+          "kind": "visual",
+          "text": "Imagen de referencia de un producto similar; no corresponde necesariamente a la pieza exacta de las capturas."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Referencia internacional · gama alta",
+          "benchmark": "Links de descenso CNC de marca: desde $145–$205 USD aprox. Sin referencia local verificada para el producto de la demo.",
+          "url": "https://motosport.com/zeta-lowering-link"
+        }
+      ]
+    }
+  ],
+  "imageCredits": [
+    {
+      "file": "assets/img/hero-rotor.jpg",
+      "use": "Imagen principal de Inicio",
+      "kind": "Referencia visual generada para esta demo en Stitch (IA)",
+      "source": "Proyecto Stitch «Accesorios Tuning — Inicio (demo)» a partir del brief aprobado.",
+      "url": null
+    },
+    {
+      "file": "assets/img/rotor-lujo.jpg",
+      "use": "Rotor de Lujo · tarjeta y detalle",
+      "kind": "Referencia visual generada para esta demo en Stitch (IA)",
+      "source": "Proyecto Stitch «Accesorios Tuning - Inicio (demo)».",
+      "url": null
+    },
+    {
+      "file": "assets/img/catch-can-kit.jpg",
+      "use": "Kit Oil Catch Can Anodizado",
+      "kind": "Referencia visual generada para esta demo en Stitch (IA)",
+      "source": "Proyecto Stitch «Accesorios Tuning — Inicio (demo)».",
+      "url": null
+    },
+    {
+      "file": "assets/img/catch-can-compact.jpg",
+      "use": "Oil Catch Can Compacto 2 Puertos",
+      "kind": "Foto de producto de tercero (referencia)",
+      "source": "Imagen de listado de producto en Amazon.",
+      "url": "https://m.media-amazon.com/images/I/716veHVrUtL._AC_SL1500_.jpg"
+    },
+    {
+      "file": "assets/img/led-t10-duo.jpg",
+      "use": "Dúo Cocuyos LED T10",
+      "kind": "Referencia visual generada para esta demo en Stitch (IA)",
+      "source": "Proyecto Stitch «Accesorios Tuning — Inicio (demo)».",
+      "url": null
+    },
+    {
+      "file": "assets/img/led-t10-unit.jpg",
+      "use": "Cocuyo LED T10",
+      "kind": "Foto de producto de tercero (referencia)",
+      "source": "Max Inc Moto · 12V T10 W5W Projector LED Bulb.",
+      "url": "https://maxincmoto.com/cdn/shop/files/001_-_12V_T10_W5W_PROJECTOR_LED_BULB_-_WHITE__56445.1527833529.1280.1280.jpg?v=1689134154"
+    },
+    {
+      "file": "assets/img/led-t15.jpg",
+      "use": "Bombillo LED T15 con Lupa (Par)",
+      "kind": "Foto de producto de tercero (referencia)",
+      "source": "Senzeal Auto · T15 W16W LED Light Bulb.",
+      "url": "https://senzeal-auto.com/products/t15-w16w-led-light-bulb-car-backup-reverse-lamp"
+    },
+    {
+      "file": "assets/img/led-1157.jpg",
+      "use": "Par LED Alta Luminosidad 1156/1157",
+      "kind": "Foto de producto de tercero (referencia)",
+      "source": "UP Auto · LED 1157 bulb pair.",
+      "url": "https://truck.upauto.com/mm5/graphics/00000001/1/web_image_watermarked/36429_01_1200x1200.jpg"
+    },
+    {
+      "file": "assets/img/regulador-presion.jpg",
+      "use": "Regulador de Presión Ajustable",
+      "kind": "Foto de producto de tercero (referencia)",
+      "source": "Parts Agent · Universal Red/Blue Adjustable Fuel Pressure Regulator Gauge Kit.",
+      "url": "https://www.partsagent.com/cdn/shop/files/Universal_Red-Blue_Adjustable_Fuel_Pressure_Regulator_Gauge_Kit_An6_Fitting_Ends_-_Parts_Agent-5541573_1024x.jpg?v=1731673245"
+    },
+    {
+      "file": "assets/img/perilla-cambios.jpg",
+      "use": "Perilla de Cambios Sport 5+R",
+      "kind": "Foto de producto de tercero (referencia)",
+      "source": "Walmart Marketplace · 5-Speed Black Round Ball Shift Knob.",
+      "url": "https://i5.walmartimages.com/seo/5-Speed-Black-Round-Ball-Shift-Knob-Acrylic-5Speed-Fing-Fast-Gear-Shifter-Short-Throw-3-Adapters-Universal-Fit-Manual-Car-Vehicles-M8x1-25-M10x1-25-M_3d562ef9-ddb7-4cf3-a692-0b6e91c064f0.5f29eeedcad30f9db34934c57350203b.jpeg"
+    },
+    {
+      "file": "assets/img/link-descenso.jpg",
+      "use": "Link de Descenso 5 Posiciones",
+      "kind": "Foto de producto de tercero (referencia)",
+      "source": "Voodoo Moto · BUSA lowering links.",
+      "url": "https://voodoomoto.com/cdn/shop/files/VLL5BUSAJ9B-2.jpg?v=1707426943"
+    }
+  ],
+  "pending": [
+    {
+      "title": "Tapas circulares «MODE POWER»",
+      "description": "Aparecen tapas rojas redondas con la leyenda MODE POWER. No se confirmó si son tapas de aceite, de depósito u otro accesorio; quedan fuera del catálogo.",
+      "status": "Por identificar"
+    },
+    {
+      "title": "Tornillería, empaques y piezas sueltas",
+      "description": "Las capturas muestran tornillos, arandelas y empaques junto a los kits. No se les asignó un producto ni un precio individual.",
+      "status": "Fuera de catálogo"
+    },
+    {
+      "title": "Barras multiperforadas",
+      "description": "Se interpretan como links de descenso de 5 posiciones. Confirma si son para moto y a qué modelo corresponden.",
+      "status": "Tentativo"
+    },
+    {
+      "title": "Perilla de cambios",
+      "description": "Se identifica como pomo 5+R, pero faltan marca, material y roscas para una ficha definitiva.",
+      "status": "Tentativo"
+    },
+    {
+      "title": "Modelos y compatibilidades",
+      "description": "No se inventaron aplicaciones exactas: las fichas indican «por confirmar» donde no hay fuente. La única compatibilidad citada (AKT NKD 125) proviene de la ficha de Nipon Power.",
+      "status": "Por confirmar"
+    },
+    {
+      "title": "Canales comerciales",
+      "description": "WhatsApp, envíos, pagos, stock y datos de contacto quedan fuera de esta etapa, tal como se acordó.",
+      "status": "Pausado"
+    },
+    {
+      "title": "Imágenes propias",
+      "description": "Las fotos de terceros y las referencias generadas son para la demo. Antes de publicar, reemplázalas por fotos propias del producto real.",
+      "status": "Antes de publicar"
+    }
+  ],
+  "layers": [
+    {
+      "level": "Nivel 1",
+      "title": "Inicio",
+      "route": "#/",
+      "description": "Hero breve, 4 accesos directos a categorías, 3 productos destacados y aviso de demo. Sin catálogo completo ni fichas largas."
+    },
+    {
+      "level": "Nivel 2",
+      "title": "Catálogo · Precios bajos · La demo",
+      "route": "#/catalogo",
+      "description": "Vistas independientes para explorar el catálogo, revisar la selección económica y consultar fuentes, créditos y pendientes."
+    },
+    {
+      "level": "Nivel 3",
+      "title": "Categoría y subcategoría",
+      "route": "#/catalogo/iluminacion-led/cocuyos-t10",
+      "description": "Cada categoría tiene su propia portada y pestañas de subcategoría; el buscador, el orden y los filtros viven en esta capa."
+    },
+    {
+      "level": "Nivel 4",
+      "title": "Detalle de producto",
+      "route": "#/producto/rotor-de-lujo-tapa-magneto",
+      "description": "Galería, variantes, precio demo, qué incluye, ficha técnica, notas, referencias de precio y productos relacionados."
+    }
+  ]
+}
